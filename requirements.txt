@@ -1,0 +1,57 @@
+# LangChain Core
+langchain
+langchain-core
+
+# OpenAI Integration
+langchain-openai
+openai
+
+# Anthropic Integration
+langchain-anthropic
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai
+google-generativeai
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+scikit-learn
+
+
+##### this requrirements show error because of version and we goes to newert version 
+
+# --- LangChain Core Ecosystem ---
+# --- LangChain Core Ecosystem ---
+# langchain==0.3.7
+# langchain-core==0.3.15
+# langchain-community==0.3.4
+
+# # --- OpenAI Integration ---
+# langchain-openai==0.2.6
+# openai==1.52.2
+
+# # --- Anthropic Integration ---
+# langchain-anthropic==0.2.2
+# anthropic==0.39.0
+
+# # --- Google Gemini Integration ---
+# langchain-google-genai==1.0.9
+# google-generativeai==0.8.3
+
+# # --- Hugging Face Integration ---
+# langchain-huggingface==0.1.2
+# transformers==4.46.2
+# huggingface-hub==0.26.2
+
+# # --- Utilities ---
+# python-dotenv==1.0.1
+# numpy==1.26.4 --only-binary=:all:
+# scikit-learn==1.5.2
